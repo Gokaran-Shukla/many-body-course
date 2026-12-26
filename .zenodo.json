@@ -1,0 +1,24 @@
+{
+  "title": "Many-Body Theory Mastery",
+  "upload_type": "lesson",
+  "description": "An interactive course in many-body theory built around the calculation of self-energies.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/many-body-course",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://gokaran-shukla.github.io/many-body-course/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ],
+  "license": "cc-by-4.0"
+}

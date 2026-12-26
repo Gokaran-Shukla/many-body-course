@@ -1,0 +1,238 @@
+{
+ "mattuck": {
+  "short": "Mattuck",
+  "title": "A Guide to Feynman Diagrams in the Many-Body Problem",
+  "by": "Richard D. Mattuck",
+  "ed": "2nd edition, 1976 (Dover 1992)",
+  "best": "the friendliest introduction ever written: pictures first, then every step of the calculation.",
+  "url": "https://www.biggerbooks.com/guide-feynman-diagrams-manybody-2nd/bk/9780486670478"
+ },
+ "mahan": {
+  "short": "Mahan",
+  "title": "Many-Particle Physics",
+  "by": "Gerald D. Mahan",
+  "ed": "3rd edition, 2000",
+  "best": "the workhorse of the field, with explicit self-energies for the electron gas, phonons and transport.",
+  "url": "https://link.springer.com/book/9780306463389"
+ },
+ "agd": {
+  "short": "Abrikosov, Gor'kov, Dzyaloshinski",
+  "title": "Methods of Quantum Field Theory in Statistical Physics",
+  "by": "A. A. Abrikosov, L. P. Gor'kov and I. E. Dzyaloshinski",
+  "ed": "1963 (Dover 1975)",
+  "best": "the classic. Short, deep, and the origin of many methods, from impurity averaging to superconductors."
+ },
+ "fetter": {
+  "short": "Fetter and Walecka",
+  "title": "Quantum Theory of Many-Particle Systems",
+  "by": "Alexander L. Fetter and John Dirk Walecka",
+  "ed": "1971 (Dover 2003)",
+  "best": "complete derivations at zero and finite temperature, with nuclear physics and helium.",
+  "url": "https://store.doverpublications.com/collections/physics-quantum-mechanics/products/9780486428277"
+ },
+ "bruus": {
+  "short": "Bruus and Flensberg",
+  "title": "Many-Body Quantum Theory in Condensed Matter Physics",
+  "by": "Henrik Bruus and Karsten Flensberg",
+  "ed": "2004",
+  "best": "a modern course with clear steps and mesoscopic applications.",
+  "url": "https://libcat.library.tamu.edu/Record/in00002034699"
+ },
+ "coleman": {
+  "short": "Coleman",
+  "title": "Introduction to Many-Body Physics",
+  "by": "Piers Coleman",
+  "ed": "2015",
+  "best": "physical insight throughout, with the best chapters on Kondo physics and heavy electrons.",
+  "url": "https://www.cambridge.org/core/books/introduction-to-manybody-physics/B7598FC1FCEE0285F5EC767E835854C8"
+ },
+ "altland": {
+  "short": "Altland and Simons",
+  "title": "Condensed Matter Field Theory",
+  "by": "Alexander Altland and Ben Simons",
+  "ed": "3rd edition, 2023",
+  "best": "path integrals, renormalisation and topology, with solved problems.",
+  "url": "https://assets.cambridge.org/97811084/94601/toc/9781108494601_toc.pdf"
+ },
+ "stefanucci": {
+  "short": "Stefanucci and van Leeuwen",
+  "title": "Nonequilibrium Many-Body Theory of Quantum Systems",
+  "by": "Gianluca Stefanucci and Robert van Leeuwen",
+  "ed": "2nd edition, 2025",
+  "best": "one contour for everything: equilibrium, real time, conserving approximations.",
+  "url": "https://www.cambridge.org/core/books/nonequilibrium-manybody-theory-of-quantum-systems/72B78EAA800B13DBC1BE0F50F20FE940"
+ },
+ "martin": {
+  "short": "Martin, Reining and Ceperley",
+  "title": "Interacting Electrons: Theory and Computational Approaches",
+  "by": "Richard M. Martin, Lucia Reining and David M. Ceperley",
+  "ed": "2016",
+  "best": "GW, DMFT and quantum Monte Carlo for real materials.",
+  "url": "https://www.cambridge.org/core/books/abs/interacting-electrons/preface/9A08DA18496DB5C81206D16EF5C4E0F9"
+ },
+ "economou": {
+  "short": "Economou",
+  "title": "Green's Functions in Quantum Physics",
+  "by": "Eleftherios N. Economou",
+  "ed": "3rd edition, 2006",
+  "best": "Green's functions of one particle: lattices, impurities, disorder and localisation.",
+  "url": "https://link.springer.com/book/10.1007/3-540-28841-4"
+ },
+ "hedin": {
+  "short": "Hedin",
+  "title": "New method for calculating the one-particle Green's function with application to the electron-gas problem",
+  "by": "L. Hedin",
+  "ed": "Physical Review 139, A796 (1965)",
+  "best": "the paper that introduced GW and the five equations.",
+  "url": "https://doi.org/10.1103/PhysRev.139.A796"
+ },
+ "golze": {
+  "short": "Golze and others",
+  "title": "The GW compendium: a practical guide to theoretical photoemission spectroscopy",
+  "by": "D. Golze, M. Dvorak and P. Rinke",
+  "ed": "Frontiers in Chemistry 7, 377 (2019)",
+  "best": "how GW is really done, with convergence and pitfalls.",
+  "url": "https://doi.org/10.3389/fchem.2019.00377",
+  "free": true
+ },
+ "onida": {
+  "short": "Onida and others",
+  "title": "Electronic excitations: density-functional versus many-body Green's-function approaches",
+  "by": "G. Onida, L. Reining and A. Rubio",
+  "ed": "Reviews of Modern Physics 74, 601 (2002)",
+  "best": "GW and Bethe–Salpeter compared with density-functional theory.",
+  "url": "https://doi.org/10.1103/RevModPhys.74.601"
+ },
+ "giustino": {
+  "short": "Giustino",
+  "title": "Electron-phonon interactions from first principles",
+  "by": "F. Giustino",
+  "ed": "Reviews of Modern Physics 89, 015003 (2017)",
+  "best": "all electron–phonon self-energies, derived and computed.",
+  "url": "https://arxiv.org/abs/1603.06965",
+  "free": true
+ },
+ "georges": {
+  "short": "Georges and others",
+  "title": "Dynamical mean-field theory of strongly correlated fermion systems",
+  "by": "A. Georges, G. Kotliar, W. Krauth and M. J. Rozenberg",
+  "ed": "Reviews of Modern Physics 68, 13 (1996)",
+  "best": "the reference for DMFT.",
+  "url": "https://doi.org/10.1103/RevModPhys.68.13"
+ },
+ "kotliar": {
+  "short": "Kotliar and others",
+  "title": "Electronic structure calculations with dynamical mean-field theory",
+  "by": "G. Kotliar and others",
+  "ed": "Reviews of Modern Physics 78, 865 (2006)",
+  "best": "DFT + DMFT explained.",
+  "url": "https://doi.org/10.1103/RevModPhys.78.865"
+ },
+ "rohringer": {
+  "short": "Rohringer and others",
+  "title": "Diagrammatic routes to nonlocal correlations beyond dynamical mean field theory",
+  "by": "G. Rohringer and others",
+  "ed": "Reviews of Modern Physics 90, 025003 (2018)",
+  "best": "dual fermions, DΓA and related methods.",
+  "url": "https://arxiv.org/abs/1705.00024",
+  "free": true
+ },
+ "hewson": {
+  "short": "Hewson",
+  "title": "The Kondo Problem to Heavy Fermions",
+  "by": "A. C. Hewson",
+  "ed": "1993",
+  "best": "everything about one magnetic impurity."
+ },
+ "bulla": {
+  "short": "Bulla and others",
+  "title": "Numerical renormalization group method for quantum impurity systems",
+  "by": "R. Bulla, T. A. Costi and T. Pruschke",
+  "ed": "Reviews of Modern Physics 80, 395 (2008)",
+  "best": "how Wilson's method works in practice.",
+  "url": "https://arxiv.org/abs/cond-mat/0701105",
+  "free": true
+ },
+ "gull": {
+  "short": "Gull and others",
+  "title": "Continuous-time Monte Carlo methods for quantum impurity models",
+  "by": "E. Gull and others",
+  "ed": "Reviews of Modern Physics 83, 349 (2011)",
+  "best": "the impurity solvers behind modern DMFT.",
+  "url": "https://arxiv.org/abs/1012.4474",
+  "free": true
+ },
+ "haug": {
+  "short": "Haug and Jauho",
+  "title": "Quantum Kinetics in Transport and Optics of Semiconductors",
+  "by": "H. Haug and A.-P. Jauho",
+  "ed": "2nd edition, 2008",
+  "best": "Keldysh theory for transport, with the Meir–Wingreen formula."
+ },
+ "rammer": {
+  "short": "Rammer",
+  "title": "Quantum Field Theory of Non-equilibrium States",
+  "by": "J. Rammer",
+  "ed": "2007",
+  "best": "kinetic equations from diagrams."
+ },
+ "aoki": {
+  "short": "Aoki and others",
+  "title": "Nonequilibrium dynamical mean-field theory and its applications",
+  "by": "H. Aoki and others",
+  "ed": "Reviews of Modern Physics 86, 779 (2014)",
+  "best": "correlated electrons in real time.",
+  "url": "https://arxiv.org/abs/1310.5329",
+  "free": true
+ },
+ "giamarchi": {
+  "short": "Giamarchi",
+  "title": "Quantum Physics in One Dimension",
+  "by": "T. Giamarchi",
+  "ed": "2003",
+  "best": "the standard book on Luttinger liquids."
+ },
+ "metzner": {
+  "short": "Metzner and others",
+  "title": "Functional renormalization group approach to correlated fermion systems",
+  "by": "W. Metzner and others",
+  "ed": "Reviews of Modern Physics 84, 299 (2012)",
+  "best": "self-energies from flow equations.",
+  "url": "https://arxiv.org/abs/1105.5289",
+  "free": true
+ },
+ "kozik": {
+  "short": "Van Houcke and others",
+  "title": "Feynman diagrams versus Fermi-gas Feynman emulator",
+  "by": "K. Van Houcke and others",
+  "ed": "Nature Physics 8, 366 (2012)",
+  "best": "diagrammatic Monte Carlo compared with a cold-atom experiment.",
+  "url": "https://arxiv.org/abs/1110.3747",
+  "free": true
+ },
+ "rickayzen": {
+  "short": "Rickayzen",
+  "title": "Green's Functions and Condensed Matter",
+  "by": "G. Rickayzen",
+  "ed": "1980 (Dover 2013)",
+  "best": "a compact second course."
+ },
+ "leblanc": {
+  "short": "LeBlanc and others",
+  "title": "Solutions of the two-dimensional Hubbard model: benchmarks and results from a wide range of numerical algorithms",
+  "by": "J. P. F. LeBlanc and others",
+  "ed": "Physical Review X 5, 041041 (2015)",
+  "best": "many methods, one model, honest comparison.",
+  "url": "https://arxiv.org/abs/1505.02290",
+  "free": true
+ },
+ "nagaosa": {
+  "short": "Nagaosa and others",
+  "title": "Anomalous Hall effect",
+  "by": "N. Nagaosa and others",
+  "ed": "Reviews of Modern Physics 82, 1539 (2010)",
+  "best": "intrinsic, skew and side-jump contributions with diagrams.",
+  "url": "https://arxiv.org/abs/0904.4154",
+  "free": true
+ }
+}

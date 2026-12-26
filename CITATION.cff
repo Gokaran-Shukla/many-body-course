@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Many-Body Theory Mastery"
+abstract: "An interactive course in many-body theory built around the calculation of self-energies."
+authors:
+  - family-names: Shukla
+    given-names: Gokaran
+    orcid: "https://orcid.org/0000-0001-9332-3332"
+repository-code: "https://github.com/Gokaran-Shukla/many-body-course"
+url: "https://gokaran-shukla.github.io/many-body-course/"
+license:
+  - CC-BY-4.0
+  - MIT
