@@ -290,7 +290,7 @@ Fluctuating-field theories with thermal spin configurations on large lattices de
 
 **Read next.** Module 30: Bose systems.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Coherent states turn the trace into an integral over fields, and an auxiliary field makes interacting electrons free.
@@ -302,6 +302,9 @@ agd 3:29.2 | shows the operator approach to the same objects.
 fetter 7:29.1 | keeps operators; compare its generating function with a path integral.
 martin 8:29.5; 25:29.1 | uses functionals, and world lines in Monte Carlo.
 stefanucci 11:29.5 | has the functional formalism without fields.
+negele 1:29.1; 7:29.3,29.4 | develops functional integrals and loop expansions in detail.
+wen 2:29.1,29.2 | includes dissipation from integrating out a bath.
+fradkin 1:29.5 | explains why condensed matter needs field theory.
 differ: Sign of S and G; the measure. Only ratios of integrals are physical, except for thermodynamics.
 :::
 

@@ -266,7 +266,7 @@ Cold atoms in tubes test Luttinger theory, spin–charge separation included, wi
 
 **Read next.** Part V: from self-energies to measured response.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: In one dimension the quasiparticle pole is replaced by power laws, and density waves are the elementary excitations.
@@ -277,6 +277,7 @@ stefanucci 2:24.2 | works out the Luttinger model in second quantisation.
 agd 4:24.1 | states where the theory of the Fermi liquid can't hold.
 martin 2:24.4 | shows experiments with spin–charge separation.
 economou 7:24.5 | remarks that all states in one dimension are localised by disorder.
+fradkin 6:24.1,24.2,24.3,24.4 | is one of the most complete introductions to the Luttinger liquid.
 differ: K or 1/K, φ and θ exchanged, and factors of 2 with spin. Check with free fermions, K = 1.
 :::
 

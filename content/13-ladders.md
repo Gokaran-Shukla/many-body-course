@@ -330,7 +330,7 @@ Fermi polarons are now seen in doped 2D semiconductors, where excitons play the 
 
 **Read next.** Module 14: exchange of magnetic fluctuations.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Repeated collisions of a pair add up to a T-matrix that replaces the bare interaction at low density.
@@ -342,6 +342,7 @@ bruus 18:13.3 | derives the Cooper instability this way.
 coleman 13:13.4; 14:13.3 | connects magnons and Cooper pairs with broken symmetry.
 stefanucci 14:13.1,13.3 | defines the T-matrix on the contour, with exchange.
 martin 15:13.1,13.4 | compares T-matrix and GW for nickel and for models.
+kadanoff 13:13.1 | derives the ladder with pair propagators and its instability.
 differ: Names. G-matrix (nuclear physics) forbids occupied intermediate states; T-matrix often includes hole–hole scattering as well.
 :::
 

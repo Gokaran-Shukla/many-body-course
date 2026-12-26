@@ -361,7 +361,7 @@ Kondo physics with topological surface states, in twisted graphene (localised or
 
 **Read next.** Module 21: a solid made of impurities.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: A localised spin in a metal is screened below an exponentially small temperature, where perturbation theory fails.

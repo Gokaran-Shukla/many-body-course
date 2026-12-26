@@ -475,6 +475,34 @@
    "solution": "import numpy as np, mb\n\ndef health(w, S, tail1):\n    bad = []\n    if np.max(S.imag) > 1e-6:\n        bad.append(\"causality\")\n    r = mb.kk_real(w, S.imag)\n    m = abs(w) < 0.3 * abs(w).max()\n    if np.max(abs(r - S.real)[m]) > 0.05 * np.max(abs(S)):\n        bad.append(\"kramers-kronig\")\n    if abs(-np.sum(S.imag) * (w[1] - w[0]) / np.pi - tail1) > 0.05 * abs(tail1):\n        bad.append(\"tail\")\n    return bad",
    "starter": "import numpy as np, mb\n\ndef health(w, S, tail1):\n    return []",
    "tests": "import numpy as np\nw = np.linspace(-40, 40, 2001)\nS = 0.5 / (w - 1 + 0.5j) + 0.5 / (w + 1 + 0.5j)\ncheck(health(w, S, 1.0) == [], \"a healthy self-energy\")\ncheck(\"causality\" in health(w, S.conj(), 1.0), \"advanced instead of retarded\")\ncheck(\"kramers-kronig\" in health(w, S.real * 0.5 + 1j * S.imag, 1.0), \"real part scaled by hand\")\ncheck(\"tail\" in health(w, S, 2.0), \"wrong weight\")"
+  },
+  {
+   "id": "35-quantum-magnets-ex1",
+   "title": "The AKLT bond",
+   "solution": "import numpy as np\n\ns2 = np.sqrt(2)\nSx = np.array([[0, 1, 0], [1, 0, 1], [0, 1, 0]]) / s2\nSy = np.array([[0, -1j, 0], [1j, 0, -1j], [0, 1j, 0]]) / s2\nSz = np.diag([1, 0, -1.0])\nD = sum(np.kron(a, a) for a in (Sx, Sy, Sz)).real\nh = D + D @ D / 3\n\ndef bond():\n    return sorted(set(np.round(np.linalg.eigvalsh(h), 9)))\n\ndef ends(L):\n    H = sum(np.kron(np.kron(np.eye(3**i), h), np.eye(3 ** (L - 2 - i))) for i in range(L - 1))\n    e = np.linalg.eigvalsh(H)\n    return int(np.sum(e < e[0] + 1e-8))",
+   "starter": "import numpy as np\n\ndef bond():\n    return [0.0]\n\ndef ends(L):\n    return 1",
+   "tests": "check_close(bond(), [-2 / 3, 4 / 3], \"spin 0 and 1 equal, spin 2 higher: 2 P_2 - 2/3\")\ncheck(ends(3) == 4 and ends(5) == 4, \"four ground states: a free spin 1/2 at each end\")"
+  },
+  {
+   "id": "35-quantum-magnets-ex2",
+   "title": "The ordered moment",
+   "solution": "import numpy as np\n\ndef moment(S, L=400):\n    k = 2 * np.pi * (np.arange(L) + 0.5) / L\n    g = (np.cos(k)[:, None] + np.cos(k)) / 2\n    return S - np.mean(0.5 / np.sqrt(1 - g**2) - 0.5)",
+   "starter": "import numpy as np\n\ndef moment(S, L=400):\n    return S",
+   "tests": "check_close(moment(0.5), 0.3034, \"spin 1/2: 0.303\", tol=0.002)\ncheck_close(moment(1.0), 0.8034, \"spin 1: a much smaller loss, relatively\", tol=0.002)"
+  },
+  {
+   "id": "36-topological-order-ex1",
+   "title": "Interactions change the topology",
+   "solution": "import numpy as np\n\ndef chern(m, s=0.0, n=20):\n    k = 2 * np.pi * np.arange(n) / n\n    sx, sy, sz = np.array([[0, 1], [1, 0]]), np.array([[0, -1j], [1j, 0]]), np.diag([1, -1])\n    v = np.array([[np.linalg.eigh(np.sin(a) * sx + np.sin(b) * sy + (m + s + np.cos(a) + np.cos(b)) * sz)[1][:, 0] for b in k] for a in k])\n    r = lambda x, i, j: np.roll(np.roll(x, -i, 0), -j, 1)\n    d = lambda a, b: np.sum(a.conj() * b, -1)\n    F = np.angle(d(v, r(v, 1, 0)) * d(r(v, 1, 0), r(v, 1, 1)) * d(r(v, 1, 1), r(v, 0, 1)) * d(r(v, 0, 1), v))\n    return int(round(F.sum() / 2 / np.pi))",
+   "starter": "import numpy as np\n\ndef chern(m, s=0.0, n=20):\n    return 0",
+   "tests": "check(abs(chern(1.0)) == 1 and chern(1.0) == -chern(-1.0), \"two topological phases with opposite sign\")\ncheck(chern(2.5) == 0, \"trivial for a large mass\")\ncheck(chern(2.5, s=-1.0) == chern(1.5), \"a static self-energy makes it topological\")"
+  },
+  {
+   "id": "36-topological-order-ex2",
+   "title": "Jain's fractions",
+   "solution": "from fractions import Fraction as F\n\ndef jain(p):\n    return F(p, 2 * p + 1)\n\ndef b_eff(nu):\n    return 1 - 2 * nu",
+   "starter": "from fractions import Fraction as F\n\ndef jain(p):\n    return F(p, 1)\n\ndef b_eff(nu):\n    return 1.0",
+   "tests": "from fractions import Fraction as F\ncheck([jain(p) for p in (1, 2, 3)] == [F(1, 3), F(2, 5), F(3, 7)], \"below one half\")\ncheck([jain(p) for p in (-2, -3)] == [F(2, 3), F(3, 5)], \"above one half: reversed field\")\ncheck(all(jain(p) == p * b_eff(jain(p)) for p in (1, 2, 3, -2, -3)), \"filling of composite fermions: nu = p B*/B\")"
   }
  ]
 }

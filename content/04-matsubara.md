@@ -313,7 +313,7 @@ The intermediate representation and the discrete Lehmann representation compress
 
 **Read next.** Module 5: the diagrams themselves.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Temperature turns time into a circle, and frequency integrals into sums that contour integration solves.
@@ -326,6 +326,8 @@ coleman 8:4.1,4.2,4.3 | adds physical examples and warnings.
 altland 3:4.1; 4:4.3 | reaches the same sums from the path integral.
 stefanucci 5:4.1 | presents imaginary time as one branch of a general contour.
 martin 5:4.2 | keeps the formalism for an appendix and uses it in the DMFT chapters.
+negele 2:4.1 | derives the formalism from functional integrals.
+kadanoff 1:4.1; 8:4.6 | invented the boundary condition in imaginary time and the way back.
 differ: The sign of G(τ) and the letters for frequencies (ω_n, ip_n, ik_n). Mahan writes ip_n for fermions and iω_n for bosons.
 :::
 

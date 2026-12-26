@@ -287,7 +287,7 @@ Multiloop and tensor-compressed fRG with full frequency dependence agree with ex
 
 **Read next.** Part VII: from formulas to production calculations.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Effective couplings change with scale, and few of them survive at low energy.
@@ -299,6 +299,7 @@ mahan 6:31.1 | applies scaling to the Kondo model.
 agd 4:31.2 | contains the two-channel vertex analysis which Shankar turned into RG language.
 martin 18:31.1 | explains NRG as a solver.
 stefanucci 14:31.4 | gives the parquet structure behind the flow.
+fradkin 4:31.1,31.2 | gives a new chapter to scaling and the renormalisation group.
 differ: Flow towards low energy with l increasing or Λ decreasing: signs of β functions flip.
 :::
 

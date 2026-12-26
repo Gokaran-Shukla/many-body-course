@@ -302,7 +302,7 @@ Second-order self-energies are standard in quantum chemistry (GF2, ADC(2)) for m
 
 **Read next.** Module 11: many electrons screen the force.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: In second order the electron creates a particle–hole pair, which gives a lifetime with an ω² law.
@@ -315,6 +315,7 @@ coleman 6:10.2; 8:10.1 | explains the T² resistivity of metals this way.
 stefanucci 7:10.1; 10:10.1; 15:10.5 | defines second Born with exchange and uses it in real time.
 martin 9:10.1,10.3; 10:10.3 | uses the dimer to compare bare and self-consistent results.
 economou 13:10.4 | has the Hubbard model as one application.
+kadanoff 4:10.1,10.2 | is the original treatment of collisions in Σ.
 differ: "Second Born" usually means both second-order diagrams with full G; in the Hubbard model only one is left.
 :::
 

@@ -335,7 +335,7 @@ Linear-scaling GW and Fan–Migdal dynamics (G1–G2 schemes), NESSi-type librar
 
 **Read next.** Part VI: fields, bosons and renormalisation.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Equations of motion for G^< and G^> with memory describe how correlated systems evolve in time.
@@ -345,6 +345,7 @@ mahan 8:28.1 | arrives at quantum Boltzmann equations.
 economou 2:28.1 | gives the time-dependent one-particle basis.
 martin 21:28.1 | points to extensions of GW and DMFT out of equilibrium.
 bruus 5:28.1; 15:28.5 | links Heisenberg's equations with the Boltzmann equation.
+kadanoff 9:28.1; 10:28.5 | contains the equations that carry the authors' names, and follows them to sound waves.
 differ: Kadanoff and Baym use g^< = 2πδ·f without i. Check n = −i G^<(t, t).
 :::
 

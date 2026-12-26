@@ -301,7 +301,7 @@ Fluctuation diagnostics asks which channel (spin, charge, pairing) produces a gi
 
 **Read next.** Module 23: simple and analytic views of strong correlation.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: A momentum-dependent self-energy needs clusters or vertices beyond the single site.

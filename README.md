@@ -4,10 +4,10 @@ A complete, free, interactive course on many-body theory with one question at it
 
 **Open the course: https://gokaran-shukla.github.io/many-body-course/**
 
-- **34 modules in 7 parts**: the tools, self-energies one by one, electrons and bosons, strong correlation, response and non-equilibrium, fields and flows, computing
-- **The Self-Energy Atlas**: 25 scenarios on one page, each with its diagram, formula, range of validity and a line of code. Leads, impurities, alloys, Hartree–Fock, second Born, GW, T-matrix, spin fluctuations, vertex corrections, phonons, polarons, superconductors, Kondo, DMFT, clusters, Hubbard I, heavy electrons, one dimension, bias, pulses, condensates
-- **Built on ten standard books** (Mattuck, Mahan, Abrikosov–Gor'kov–Dzyaloshinski, Fetter–Walecka, Bruus–Flensberg, Coleman, Altland–Simons, Stefanucci–van Leeuwen, Martin–Reining–Ceperley, Economou). All 157 chapters are mapped to lessons, and every module compares what the books say
-- 128 quizzes, 68 auto-graded Python exercises, 31 interactive simulations, Feynman diagrams throughout
+- **36 modules in 8 parts**: the tools, self-energies one by one, electrons and bosons, strong correlation, response and non-equilibrium, fields and flows, computing, magnets and topological matter
+- **The Self-Energy Atlas**: 28 scenarios on one page, each with its diagram, formula, range of validity and a line of code. Leads, impurities, alloys, Hartree–Fock, second Born, GW, T-matrix, spin fluctuations, vertex corrections, phonons, polarons, superconductors, Kondo, DMFT, clusters, Hubbard I, heavy electrons, one dimension, bias, pulses, condensates
+- **Built on sixteen standard books** (Mattuck, Mahan, Abrikosov–Gor'kov–Dzyaloshinski, Fetter–Walecka, Bruus–Flensberg, Coleman, Altland–Simons, Stefanucci–van Leeuwen, Martin–Reining–Ceperley, Economou, Pines–Nozières, Kadanoff–Baym, Negele–Orland, Auerbach, Fradkin, Wen). All 239 chapters are mapped to lessons, and every module compares what the books say
+- 134 quizzes, 72 auto-graded Python exercises, 33 interactive simulations, Feynman diagrams throughout
 - After every module a project with a complete program, its real output and a line-by-line explanation: GW for the electron gas, FLEX, Eliashberg equations, a numerical renormalisation group, DMFT of the Mott transition, cluster perturbation theory, Kadanoff–Baym dynamics, inelastic NEGF transport, maximum entropy, a continuous-time Monte Carlo solver and more, checked against exact results wherever they exist
 - For beginners: plain-words openings, a glossary in the page, a first-reading mode and one-page summaries
 

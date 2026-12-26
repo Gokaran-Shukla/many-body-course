@@ -296,7 +296,7 @@ NEGF with $GW$ and electron–phonon self-energies for devices with ten thousand
 
 **Read next.** Module 28: the same physics in real time.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Current through an interacting region follows from G^< and G^>, with leads and collisions as additive self-energies.

@@ -323,7 +323,7 @@ Full contour theories now simulate pump–probe photoemission from first princip
 
 **Read next.** Module 27: the same equations in steady state, with interaction.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Ordering along a closed time contour keeps the diagram rules out of equilibrium and doubles the information in G.
@@ -334,6 +334,7 @@ bruus 5:26.1; 7:26.4 | prepares time-dependent quantum theory and mesoscopic dis
 economou 2:26.1; 11:26.2 | discusses time-dependent Green's functions of one particle and several kinds of G.
 fetter 9:26.2 | stays in linear response, with real-time functions at finite temperature.
 coleman 9:26.2 | proves the fluctuation–dissipation theorem used here.
+kadanoff 6:26.5; 7:26.5; 8:26.3; 9:26.5 | is the source: kinetic equations from Green's functions.
 differ: Branch names (+ and − exchanged), and G^K with or without a factor ½. G^< and G^> are the same everywhere up to i.
 :::
 

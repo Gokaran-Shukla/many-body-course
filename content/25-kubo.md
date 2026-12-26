@@ -288,7 +288,7 @@ Vertex corrections for realistic alloys (KKR–CPA with vertex, supercell Kubo) 
 
 **Read next.** Module 26: response beyond the linear regime.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Response functions are two-particle functions. A bubble plus the ladder that matches Σ gives the right conductivity.
@@ -301,6 +301,9 @@ fetter 5:25.1; 9:25.1 | treats linear response to external fields.
 altland 7:25.1,25.2; 8:25.5 | derives response from the field integral and connects Hall conductivity with topology.
 stefanucci 13:25.1,25.3 | relates response, vertices and the choice of self-energy.
 martin 5:25.1; 14:25.2 | concentrates on optical response.
+negele 5:25.1 | defines response functions carefully.
+pines 2:25.1 | builds linear response on physical arguments.
+kadanoff 6:25.1 | shows which approximations respect conservation laws.
 differ: Units (e²/h or e²/ħ), and the sign of Berry curvature. Check with a two-band model.
 :::
 

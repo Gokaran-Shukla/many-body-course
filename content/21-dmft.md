@@ -363,7 +363,7 @@ Real-frequency tensor-network and NRG solvers resolve DMFT spectra of three-orbi
 
 **Read next.** Module 22: bringing back the momentum.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: In high dimension the self-energy is local and equals that of an impurity in a self-consistent bath.

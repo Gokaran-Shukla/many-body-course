@@ -590,13 +590,13 @@ LOGO = "Σ"
 def ten_foot(depth: str) -> str:
     """The ten core books, named at the foot of every page."""
     links = "".join(f'<li><a href="{depth}ten-books.html#ten-{k}">{esc(BOOKS[k]["title"])}</a> <span class="muted">{esc(BOOKS[k]["by"])}</span></li>' for k in TEN)
-    return f'<footer class="tenfoot"><p><b>The ten books behind this course</b></p><ol>{links}</ol></footer>'
+    return f'<footer class="tenfoot"><p><b>The sixteen books behind this course</b></p><ol>{links}</ol></footer>'
 
 
 def ten_home() -> str:
     cards = "".join(f'<a class="tencard" href="ten-books.html#ten-{k}"><b>{esc(BOOKS[k]["title"])}</b><span class="muted small">{esc(BOOKS[k]["by"])} · {esc(BOOKS[k]["ed"])}</span>'
                     f'<span class="small">{len(TEN[k])} chapters{" and appendices" if any(not c[0].isdigit() for c in TEN[k]) else ""} mapped to this course</span></a>' for k in TEN)
-    return (f'<h2 class="section-title">Built on ten books</h2><p>Each module merges what these books teach about its topic, and ends with a comparison: '
+    return (f'<h2 class="section-title">Built on sixteen books</h2><p>Each module merges what these books teach about its topic, and ends with a comparison: '
             f'what they agree on, what each adds, and where they differ. <a href="ten-books.html">See every chapter mapped</a>.</p><div class="tencards">{cards}</div>')
 
 
@@ -628,7 +628,7 @@ def page(title: str, body: str, nav: str, depth: str = "", extra_head: str = "",
   </div>
   <nav class="top-links">
     <a href="{depth}atlas.html">Σ Atlas</a>
-    <a href="{depth}ten-books.html">Ten Books</a>
+    <a href="{depth}ten-books.html">Book Map</a>
     <a href="{depth}glossary.html">Glossary</a>
     <a href="{depth}lab.html">Self-Energy Lab</a>
     <a href="{depth}arena.html">Practice Arena</a>
@@ -664,7 +664,7 @@ def sidebar(modules: list[dict], active: str, depth: str) -> str:
     return (f'<div class="side-head">Course modules</div><ol class="modlist">{"".join(items)}</ol>'
             f'<div class="side-foot"><a href="{depth}index.html#plan">Study plan</a> · '
             f'<a href="{depth}cheatsheet.html">Cheat sheet</a> · <a href="{depth}lab.html">Lab</a> · '
-            f'<a href="{depth}glossary.html">Glossary</a> · <a href="{depth}bookshelf.html">Bookshelf</a> · <a href="{depth}ten-books.html">Ten books</a> · <a href="{depth}atlas.html">Self-energy atlas</a></div>')
+            f'<a href="{depth}glossary.html">Glossary</a> · <a href="{depth}bookshelf.html">Bookshelf</a> · <a href="{depth}ten-books.html">Book map</a> · <a href="{depth}atlas.html">Self-energy atlas</a></div>')
 
 
 def card_html(m: dict) -> str:
@@ -949,7 +949,7 @@ Wrong answers go into your <b>review deck</b>.</p>
         shelf.append(f'<section class="shelfbook" id="{key}"><h3>{esc(b["title"])}</h3>'
                      f'<p class="muted">{esc(b["by"])}, {esc(b["ed"])}{link}</p><p><b>Best for:</b> {md_inline(b["best"])}</p>'
                      + (f'<details><summary>Where it fits in this course</summary><ul>{rows}</ul></details>' if rows else "")
-                     + (f'<p><a href="ten-books.html#ten-{key}">One of the ten core books: see every chapter mapped to this course</a></p>' if key in TEN else "") + "</section>")
+                     + (f'<p><a href="ten-books.html#ten-{key}">One of the sixteen core books: see every chapter mapped to this course</a></p>' if key in TEN else "") + "</section>")
     sec_title = {}
     for m in manifest:
         for c in m["concepts"]:
@@ -974,7 +974,7 @@ Wrong answers go into your <b>review deck</b>.</p>
         fb.append(f'<section class="shelfbook" id="ten-{key}"><h2>{esc(b["title"])}</h2><p class="muted">{esc(b["by"])}, {esc(b["ed"])}</p>'
                   f'<p>{md_inline(b["best"])}</p>{"".join(trs)}</section>')
     fb_md = Renderer("tenbooks").render((CONTENT / "_tenbooks.md").read_text().replace("{chapters}", str(nch)).replace("{modules}", str(len(modules))))
-    (OUT / "ten-books.html").write_text(page("Ten Books", f'<h1>Ten books, one course</h1>{fb_md}{"".join(fb)}', nav, "", page_id="tenbooks"))
+    (OUT / "ten-books.html").write_text(page("Book Map", f'<h1>Sixteen books, one course</h1>{fb_md}{"".join(fb)}', nav, "", page_id="tenbooks"))
     at = Renderer("atlas")
     at_html = add_tooltips(at.render((CONTENT / "_atlas.md").read_text()))
     def seclink(m):

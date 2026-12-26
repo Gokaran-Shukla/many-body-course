@@ -312,7 +312,7 @@ Clean "strange metals" with linear resistivity, small Fermi surfaces in heavy fe
 
 **Read next.** Module 20: one magnetic atom in a Fermi liquid.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Quasiparticles near the Fermi surface live long, have weight Z, and enclose a fixed volume in momentum space.
@@ -325,6 +325,10 @@ fetter 5:19.3; 14:19.1 | derives zero sound and discusses liquid helium.
 altland 5:19.1 | shows Fermi liquids in field theory.
 stefanucci 6:19.1; 11:19.2; 15:19.1 | proves Luttinger–Ward statements and the behaviour of quasiparticles.
 martin 3:19.5; 7:19.1; 8:19.2 | discusses the meaning of the theorem for Mott insulators.
+negele 6:19.1,19.3 | gives a compact chapter on Landau's theory.
+pines 1:19.1,19.3; 2:19.3 | is the best physical explanation of quasiparticles and zero sound.
+kadanoff 11:19.1 | derives Landau's equations from Green's functions.
+wen 5:19.1 | presents Fermi liquids as a field theory of the Fermi surface.
 differ: Definition of F (some books use Z = F/(2l+1)) and density of states of one or two spins in it.
 :::
 

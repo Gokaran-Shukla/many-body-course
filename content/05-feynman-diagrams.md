@@ -335,7 +335,7 @@ Algorithms now sum all connected diagrams of a given order with determinants, in
 
 **Read next.** Module 6: from the series to the self-energy.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Wick's theorem turns the expansion into pictures, each with a fixed value, and disconnected parts cancel.
@@ -349,6 +349,7 @@ altland 4:5.1,5.3,5.7 | starts with a simple integral to show why such series ar
 stefanucci 5:5.2; 7:5.3,5.4,5.5 | treats Wick's theorem as the solution of a differential equation, a most elegant view.
 martin 9:5.2,5.3,5.4 | condenses all this in one chapter.
 economou 12:5.3 | compares three ways to calculate the many-body function.
+negele 2:5.1; 3:5.1,5.4 | gives the most careful rules for symmetry factors and Goldstone diagrams.
 differ: The factor carried by a wavy line (−V, iV or V) and by a loop. Always calibrate a new book on Hartree and Fock.
 :::
 

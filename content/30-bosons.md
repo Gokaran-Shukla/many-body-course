@@ -184,6 +184,35 @@ Which statements hold for a weakly interacting Bose gas?
 > The factor 2 between condensate and thermal gas is the exchange term: identical bosons in different states bunch.
 :::
 
+## 30.7 Superfluid helium: two fluids, three sounds, vortices
+
+Liquid ⁴He is dense and strongly interacting: only about 7 % of the atoms sit in the condensate, yet *all* of it is superfluid at $T=0$. The condensate fraction and the superfluid density are different things. The second is defined by the response to a *transverse* probe, a slowly turning vessel:
+
+$$\rho_n=\lim_{q\to0}\chi^T(q,0),\qquad\rho_s=\rho-\rho_n,\qquad\chi^L(q\to0)=\rho\ \text{(always)}.$$
+
+A normal liquid has $\chi^T=\chi^L$. In a superfluid they differ, and the phase of the condensate gives $\mathbf v_s=\frac\hbar m\nabla\varphi$.
+
+**Excitations.** Phonons at small $k$, then a minimum, the **roton**, at $k_0=1.9$ Å⁻¹ with $\Delta=8.6$ K. Feynman: $E(k)\le\frac{\hbar^2k^2}{2mS(k)}$, so the minimum is the shadow of the peak in the structure factor. Landau's critical velocity is set by rotons, 58 m/s, in practice much less because of vortices. In the language of this course: $\Sigma_{11},\Sigma_{12}$ are large, but the identities of 30.2 still guarantee sound. The one-particle and density spectra share their poles, because the condensate mixes them.
+
+**Two fluids.** At $T>0$ the gas of excitations is the normal part, $\rho_n=\frac{1}{3}\int\frac{\dd^3p}{(2\pi\hbar)^3}p^2\left(-\frac{\partial n}{\partial E}\right)$. It carries all entropy. So there are two sounds:
+
+| Sound | What moves | Speed |
+|---|---|---|
+| First | both parts together: density | 238 m/s |
+| Second | against each other: *temperature* waves | $c_2^2=\frac{\rho_s}{\rho_n}\frac{Ts^2}{c_v}\to\frac{c_1^2}3$ for $T\to0$ |
+| Quasi-particle (collisionless) | the excitations themselves | near $c_1$ |
+
+**Vortices.** The phase must return to itself: $\oint\mathbf v_s\cdot\dd\mathbf l=n\frac hm$. A rotating superfluid is pierced by lines, each with one quantum, $n_v=\frac{2m\Omega}{h}$. Their structure comes from the **non-uniform** condensate, $\left[-\frac{\hbar^2\nabla^2}{2m}-\mu+g|\Phi|^2\right]\Phi=0$ (Gross and Pitaevskii), with a core of the size of the healing length.
+
+:::quiz single
+A bucket of superfluid helium at $T\approx0$ is slowly set into rotation. What does the liquid do?
+- [ ] It turns with the bucket
+- [x] It stays at rest until the bucket is fast enough for the first vortex
+- [ ] It turns the other way
+- [ ] It becomes normal
+> The transverse response vanishes at $T=0$: walls can't drag the superfluid part.
+:::
+
 ## This module on one page
 
 - $b_0\to\sqrt{N_0}$. $E=\sqrt{\epsilon(\epsilon+2gn)}$, sound $c=\sqrt{gn/m}$.
@@ -285,7 +314,7 @@ Quantum droplets and supersolids of dipolar atoms rest on the Lee–Huang–Yang
 
 **Read next.** Module 31: changing scale.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: A condensate gives normal and anomalous self-energies and a gapless sound mode.
@@ -298,6 +327,8 @@ bruus 1:30.1 | gives second quantisation for bosons as a basis.
 mattuck 7:30.1; 13:30.4 | introduces bosons and collective excitations.
 stefanucci 16:30.2 | provides a general theory of boson propagators on the contour.
 martin 25:30.4 | shows path-integral Monte Carlo of helium.
+pines 6:30.7; 7:30.2,30.7; 8:30.7; 9:30.7; 10:30.7; 11:30.7; 12:30.7; 13:30.7; 14:30.2,30.3; 15:30.7 | devotes its second volume to superfluids. Section 30.7 follows it.
+wen 3:30.1,30.2,30.6 | treats interacting bosons with path integrals and effective theories.
 differ: Sign of the anomalous function and of the second row; n or n0 in gn. Differences are of higher order.
 :::
 

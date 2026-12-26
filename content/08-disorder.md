@@ -346,7 +346,7 @@ First-principles alloy theory (KKR-CPA) predicts high-entropy alloys. Cluster an
 
 **Read next.** Module 9: the simplest effect of the other electrons.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Averaging over impurities gives momentum states a lifetime, with a diagram technique of dashed lines.

@@ -301,7 +301,7 @@ First-principles polaron equations now find the shape and energy of polarons in 
 
 **Read next.** Module 18: two electrons bound by phonons.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: A single carrier drags a cloud of bosons. For local coupling the problem can be solved exactly.

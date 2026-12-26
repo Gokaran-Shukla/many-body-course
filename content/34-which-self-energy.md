@@ -8,7 +8,7 @@ tag: Look at the physics first, then choose the diagrams. And check the choice.
 first: 1,2,3,4
 ---
 
-You have met more than a dozen self-energies. This last module puts them on the same footing: a guide for choosing, and a contest in which all of them calculate the same system, with the exact result as referee.
+You have met more than a dozen self-energies. This module puts them on the same footing: a guide for choosing, and a contest in which all of them calculate the same system, with the exact result as referee.
 
 :::start
 plain: A carpenter doesn't ask which tool is best. He asks what the wood is like and what the joint must carry. Then the choice is easy, and he still tests the joint before anyone sits on the chair.
@@ -351,7 +351,7 @@ The field moves towards systematic combinations: positive-definite vertex correc
 
 **Read next.** The [Self-Energy Atlas](../atlas.html) has all scenarios on one page, and the [bookshelf](../bookshelf.html) tells where to go deeper.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Every book ends with the advice to know the physics before choosing diagrams.

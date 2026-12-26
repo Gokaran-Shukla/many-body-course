@@ -78,6 +78,52 @@
   "best": "Green's functions of one particle: lattices, impurities, disorder and localisation.",
   "url": "https://link.springer.com/book/10.1007/3-540-28841-4"
  },
+ "negele": {
+  "short": "Negele and Orland",
+  "title": "Quantum Many-Particle Systems",
+  "by": "John W. Negele and Henri Orland",
+  "ed": "1988 (Westview 1998)",
+  "best": "functional integrals and Monte Carlo built up from coherent states, with nuclei as well as solids in mind.",
+  "url": "https://www.routledge.com/Quantum-Many-particle-Systems/Negele-Orland/p/book/9780738200521"
+ },
+ "pines": {
+  "short": "Pines and Nozières",
+  "title": "The Theory of Quantum Liquids, volumes I and II",
+  "by": "David Pines and Philippe Nozières",
+  "ed": "1966 and 1990",
+  "best": "physical understanding of Fermi liquids, response functions and superfluid helium, with little formalism. Chapters are counted here through both volumes.",
+  "url": "https://www.routledge.com/Theory-Of-Quantum-Liquids-Superfluid-Bose-Liquids/Nozieres-Pines/p/book/9780201408416"
+ },
+ "kadanoff": {
+  "short": "Kadanoff and Baym",
+  "title": "Quantum Statistical Mechanics",
+  "by": "Leo P. Kadanoff and Gordon Baym",
+  "ed": "1962",
+  "best": "the origin of non-equilibrium Green's functions and conserving approximations. Two hundred pages, all essential."
+ },
+ "wen": {
+  "short": "Wen",
+  "title": "Quantum Field Theory of Many-Body Systems",
+  "by": "Xiao-Gang Wen",
+  "ed": "2004",
+  "best": "topological order, quantum Hall states and spin liquids, by the physicist who named them."
+ },
+ "fradkin": {
+  "short": "Fradkin",
+  "title": "Field Theories of Condensed Matter Physics",
+  "by": "Eduardo Fradkin",
+  "ed": "2nd edition, 2013",
+  "best": "field theory of magnets, Luttinger liquids, quantum Hall fluids and entanglement.",
+  "url": "https://www.cambridge.org/core/books/field-theories-of-condensed-matter-physics/contents/F884E67551BAB327735735A42BC8E885"
+ },
+ "auerbach": {
+  "short": "Auerbach",
+  "title": "Interacting Electrons and Quantum Magnetism",
+  "by": "Assa Auerbach",
+  "ed": "1994",
+  "best": "spins: exchange, spin waves, path integrals and Schwinger bosons, short and clear.",
+  "url": "https://link.springer.com/book/9780387942865"
+ },
  "hedin": {
   "short": "Hedin",
   "title": "New method for calculating the one-particle Green's function with application to the electron-gas problem",

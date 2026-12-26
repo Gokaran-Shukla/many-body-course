@@ -331,7 +331,7 @@ Full-bandwidth and momentum-dependent Eliashberg codes treat hydrides under pres
 
 **Read next.** Part IV: strong correlation. Module 19 asks why metals look simple.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Pairing adds anomalous propagators, and Dyson's equation becomes a 2 × 2 matrix whose off-diagonal self-energy is the gap.

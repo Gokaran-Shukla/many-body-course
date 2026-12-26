@@ -316,7 +316,7 @@ Transport through single molecules, atomic wires and 2D junctions is computed ro
 
 **Read next.** Module 8: when the obstacles are random.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Integrating out a free environment gives an exact, energy-dependent self-energy with shift and width.

@@ -294,11 +294,11 @@ Automated workflows compute GW gaps for thousands of materials with error contro
 
 **Read next.** Module 33: numerically exact methods.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Turning Σ into numbers for solids is mostly a matter of screening, basis sets and continuation.
-martin 12:32.1,32.2; 13:32.1; 19:32.4; 20:32.4; 21:32.4; 14:32.2 | is the only one of the ten books that covers practice for GW, BSE and DMFT.
+martin 12:32.1,32.2; 13:32.1; 19:32.4; 20:32.4; 21:32.4; 14:32.2 | is the only one of the sixteen books that covers practice for GW, BSE and DMFT.
 mahan 5:32.1; 9:32.2 | gives the electron gas data on which functionals are based, and optics of solids.
 stefanucci 15:32.1; 16:32.3; 17:32.5 | contains numerical results for the electron gas and the formal basis of electron–phonon theory from first principles.
 fetter 15:32.1 | shows the same programme for atomic nuclei.

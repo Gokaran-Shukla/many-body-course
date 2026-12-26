@@ -2,7 +2,7 @@
 
 Each module is `content/NN-slug.md` with front matter: `title`, `part`, `focus`, `time`, `summary` (text after " Project - " is dropped on the home page), `tag` (one plain sentence) and `first` (sections for a first reading).
 
-Order in a module: introduction, `:::start` card, sections `## N.k Title`, `## This module on one page`, `## Challenge questions`, `## Plan your project: …` with one `:::answer` holding a program, its output and the walkthrough, `## The research frontier`, `## Ten books, one chapter`, further reading.
+Order in a module: introduction, `:::start` card, sections `## N.k Title`, `## This module on one page`, `## Challenge questions`, `## Plan your project: …` with one `:::answer` holding a program, its output and the walkthrough, `## The research frontier`, `## Sixteen books, one chapter`, further reading.
 
 | Block | Syntax |
 |---|---|

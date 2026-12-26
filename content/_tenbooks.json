@@ -1,650 +1,990 @@
 {
- "mattuck": [
-  [
-   "0",
-   "The many-body problem, for everybody"
-  ],
-  [
-   "1",
-   "Feynman diagrams, or how to solve the many-body problem by means of pictures"
-  ],
-  [
-   "2",
-   "Classical quasi particles and the pinball propagator"
-  ],
-  [
-   "3",
-   "Quantum quasi particles and the quantum pinball propagator"
-  ],
-  [
-   "4",
-   "Quasi particles in Fermi systems"
-  ],
-  [
-   "5",
-   "Ground state energy and the vacuum amplitude"
-  ],
-  [
-   "6",
-   "Bird's-eye view of diagram methods"
-  ],
-  [
-   "7",
-   "Occupation number formalism (second quantization)"
-  ],
-  [
-   "8",
-   "More about quasi particles"
-  ],
-  [
-   "9",
-   "The single-particle propagator re-visited"
-  ],
-  [
-   "10",
-   "Dyson's equation, renormalization, RPA and ladder approximations"
-  ],
-  [
-   "11",
-   "Self-consistent renormalization and the existence of the Fermi surface"
-  ],
-  [
-   "12",
-   "Ground state energy of electron gas and nuclear matter"
-  ],
-  [
-   "13",
-   "Collective excitations and the two-particle propagator"
-  ],
-  [
-   "14",
-   "Fermi systems at finite temperature"
-  ],
-  [
-   "15",
-   "Diagram methods in superconductivity"
-  ],
-  [
-   "16",
-   "Phonons from a many-body viewpoint"
-  ],
-  [
-   "17",
-   "Quantum field theory of phase transitions in Fermi systems"
-  ],
-  [
-   "18",
-   "Feynman diagrams in the Kondo problem"
-  ],
-  [
-   "19",
-   "The renormalization group"
-  ]
- ],
- "mahan": [
-  [
-   "1",
-   "Introductory material"
-  ],
-  [
-   "2",
-   "Green's functions at zero temperature"
-  ],
-  [
-   "3",
-   "Nonzero temperatures"
-  ],
-  [
-   "4",
-   "Exactly solvable models"
-  ],
-  [
-   "5",
-   "Homogeneous electron gas"
-  ],
-  [
-   "6",
-   "Strong correlations"
-  ],
-  [
-   "7",
-   "Electron–phonon interaction"
-  ],
-  [
-   "8",
-   "dc conductivities"
-  ],
-  [
-   "9",
-   "Optical properties of solids"
-  ],
-  [
-   "10",
-   "Superconductivity"
-  ],
-  [
-   "11",
-   "Superfluids"
-  ]
- ],
- "agd": [
-  [
-   "1",
-   "General properties of many-particle systems at low temperatures"
-  ],
-  [
-   "2",
-   "Methods of quantum field theory for T = 0"
-  ],
-  [
-   "3",
-   "The diagram technique for T ≠ 0"
-  ],
-  [
-   "4",
-   "Theory of the Fermi liquid"
-  ],
-  [
-   "5",
-   "Systems of interacting bosons"
-  ],
-  [
-   "6",
-   "Electromagnetic radiation in an absorbing medium"
-  ],
-  [
-   "7",
-   "Theory of superconductivity"
-  ]
- ],
- "fetter": [
-  [
-   "1",
-   "Second quantization"
-  ],
-  [
-   "2",
-   "Statistical mechanics"
-  ],
-  [
-   "3",
-   "Green's functions and field theory (fermions)"
-  ],
-  [
-   "4",
-   "Fermi systems"
-  ],
-  [
-   "5",
-   "Linear response and collective modes"
-  ],
-  [
-   "6",
-   "Bose systems"
-  ],
-  [
-   "7",
-   "Field theory at finite temperature"
-  ],
-  [
-   "8",
-   "Physical systems at finite temperature"
-  ],
-  [
-   "9",
-   "Real-time Green's functions and linear response"
-  ],
-  [
-   "10",
-   "Canonical transformations"
-  ],
-  [
-   "11",
-   "Nuclear matter"
-  ],
-  [
-   "12",
-   "Phonons and electrons"
-  ],
-  [
-   "13",
-   "Superconductivity"
-  ],
-  [
-   "14",
-   "Superfluid helium"
-  ],
-  [
-   "15",
-   "Applications to finite systems: the atomic nucleus"
-  ]
- ],
- "bruus": [
-  [
-   "1",
-   "First and second quantization"
-  ],
-  [
-   "2",
-   "The electron gas"
-  ],
-  [
-   "3",
-   "Phonons; coupling to electrons"
-  ],
-  [
-   "4",
-   "Mean-field theory"
-  ],
-  [
-   "5",
-   "Time dependence in quantum theory"
-  ],
-  [
-   "6",
-   "Linear response theory"
-  ],
-  [
-   "7",
-   "Transport in mesoscopic systems"
-  ],
-  [
-   "8",
-   "Green's functions"
-  ],
-  [
-   "9",
-   "Equation of motion theory"
-  ],
-  [
-   "10",
-   "Transport in interacting mesoscopic systems"
-  ],
-  [
-   "11",
-   "Imaginary-time Green's functions"
-  ],
-  [
-   "12",
-   "Feynman diagrams and external potentials"
-  ],
-  [
-   "13",
-   "Feynman diagrams and pair interactions"
-  ],
-  [
-   "14",
-   "The interacting electron gas"
-  ],
-  [
-   "15",
-   "Fermi liquid theory"
-  ],
-  [
-   "16",
-   "Impurity scattering and conductivity"
-  ],
-  [
-   "17",
-   "Green's functions and phonons"
-  ],
-  [
-   "18",
-   "Superconductivity"
-  ],
-  [
-   "19",
-   "1D electron gases and Luttinger liquids"
-  ]
- ],
- "coleman": [
-  [
-   "1",
-   "Scales and complexity"
-  ],
-  [
-   "2",
-   "Quantum fields"
-  ],
-  [
-   "3",
-   "Conserved particles"
-  ],
-  [
-   "4",
-   "Simple examples of second quantization"
-  ],
-  [
-   "5",
-   "Green's functions"
-  ],
-  [
-   "6",
-   "Landau Fermi-liquid theory"
-  ],
-  [
-   "7",
-   "Zero-temperature Feynman diagrams"
-  ],
-  [
-   "8",
-   "Finite-temperature many-body physics"
-  ],
-  [
-   "9",
-   "Fluctuation–dissipation theorem and linear response theory"
-  ],
-  [
-   "10",
-   "Electron transport theory"
-  ],
-  [
-   "11",
-   "Phase transitions and broken symmetry"
-  ],
-  [
-   "12",
-   "Path integrals"
-  ],
-  [
-   "13",
-   "Path integrals and itinerant magnetism"
-  ],
-  [
-   "14",
-   "Superconductivity and BCS theory"
-  ],
-  [
-   "15",
-   "Retardation and anisotropic pairing"
-  ],
-  [
-   "16",
-   "Local moments and the Kondo effect"
-  ],
-  [
-   "17",
-   "Heavy electrons"
-  ],
-  [
-   "18",
-   "Mixed valence, fluctuations, and topology"
-  ]
- ],
- "altland": [
-  [
-   "1",
-   "From particles to fields"
-  ],
-  [
-   "2",
-   "Second quantization"
-  ],
-  [
-   "3",
-   "Path integral"
-  ],
-  [
-   "4",
-   "Perturbation theory"
-  ],
-  [
-   "5",
-   "Broken symmetry and collective phenomena"
-  ],
-  [
-   "6",
-   "Renormalization group"
-  ],
-  [
-   "7",
-   "Response functions"
-  ],
-  [
-   "8",
-   "Topological field theory"
-  ],
-  [
-   "9",
-   "Relativistic field theory"
-  ],
-  [
-   "10",
-   "Gauge theory"
-  ],
-  [
-   "11",
-   "Nonequilibrium (classical)"
-  ],
-  [
-   "12",
-   "Nonequilibrium (quantum)"
-  ]
- ],
- "stefanucci": [
-  [
-   "1",
-   "Second quantization"
-  ],
-  [
-   "2",
-   "Getting familiar with second quantization: model Hamiltonians"
-  ],
-  [
-   "3",
-   "Time-dependent problems and equations of motion"
-  ],
-  [
-   "4",
-   "The contour idea"
-  ],
-  [
-   "5",
-   "Nonequilibrium Green's functions"
-  ],
-  [
-   "6",
-   "One-particle Green's function: exact results"
-  ],
-  [
-   "7",
-   "One-particle Green's function: diagrammatic expansion"
-  ],
-  [
-   "8",
-   "Hartree–Fock approximation"
-  ],
-  [
-   "9",
-   "Kadanoff–Baym equations"
-  ],
-  [
-   "10",
-   "Self-energy and screened interaction: exact results"
-  ],
-  [
-   "11",
-   "Grand potential: diagrammatic expansion and variational forms"
-  ],
-  [
-   "12",
-   "Conserving approximations"
-  ],
-  [
-   "13",
-   "Linear response theory"
-  ],
-  [
-   "14",
-   "Two-particle Green's function: diagrammatic expansion"
-  ],
-  [
-   "15",
-   "Electron gas: equilibrium and nonequilibrium correlation effects"
-  ],
-  [
-   "16",
-   "Green's functions for nonequilibrium fermion–boson systems"
-  ],
-  [
-   "17",
-   "From Green's functions to simplified many-body approaches"
-  ]
- ],
- "martin": [
-  [
-   "1",
-   "The many-electron problem: introduction"
-  ],
-  [
-   "2",
-   "Signatures of electron correlation"
-  ],
-  [
-   "3",
-   "Concepts and models for interacting electrons"
-  ],
-  [
-   "4",
-   "Mean fields and auxiliary systems"
-  ],
-  [
-   "5",
-   "Correlation functions"
-  ],
-  [
-   "6",
-   "Many-body wavefunctions"
-  ],
-  [
-   "7",
-   "Particles and quasi-particles"
-  ],
-  [
-   "8",
-   "Functionals in many-particle physics"
-  ],
-  [
-   "9",
-   "Many-body perturbation theory: expansion in the interaction"
-  ],
-  [
-   "10",
-   "Many-body perturbation theory via functional derivatives"
-  ],
-  [
-   "11",
-   "The RPA and the GW approximation for the self-energy"
-  ],
-  [
-   "12",
-   "GWA calculations in practice"
-  ],
-  [
-   "13",
-   "GWA calculations: illustrative results"
-  ],
-  [
-   "14",
-   "RPA and beyond: the Bethe–Salpeter equation"
-  ],
-  [
-   "15",
-   "Beyond the GW approximation"
-  ],
-  [
-   "16",
-   "Dynamical mean-field theory"
-  ],
-  [
-   "17",
-   "Beyond the single-site approximation in DMFT"
-  ],
-  [
-   "18",
-   "Solvers for embedded systems"
-  ],
-  [
-   "19",
-   "Characteristic hamiltonians for solids with d and f states"
-  ],
-  [
-   "20",
-   "Examples of calculations for solids with d and f states"
-  ],
-  [
-   "21",
-   "Combining Green's functions approaches: an outlook"
-  ],
-  [
-   "22",
-   "Introduction to stochastic methods"
-  ],
-  [
-   "23",
-   "Variational Monte Carlo"
-  ],
-  [
-   "24",
-   "Projector quantum Monte Carlo"
-  ],
-  [
-   "25",
-   "Path integral Monte Carlo"
-  ]
- ],
- "economou": [
-  [
-   "1",
-   "Time-independent Green's functions"
-  ],
-  [
-   "2",
-   "Time-dependent Green's functions"
-  ],
-  [
-   "3",
-   "Physical significance of G: the free-particle case"
-  ],
-  [
-   "4",
-   "Green's functions and perturbation theory"
-  ],
-  [
-   "5",
-   "Green's functions for tight-binding Hamiltonians"
-  ],
-  [
-   "6",
-   "Single impurity scattering"
-  ],
-  [
-   "7",
-   "Two or more impurities; disordered systems"
-  ],
-  [
-   "8",
-   "Electrical conductivity and Green's functions"
-  ],
-  [
-   "9",
-   "Localization, transport, and Green's functions"
-  ],
-  [
-   "10",
-   "Many-body systems: definitions"
-  ],
-  [
-   "11",
-   "Properties and use of the Green's functions"
-  ],
-  [
-   "12",
-   "Calculational methods for g"
-  ],
-  [
-   "13",
-   "Applications"
-  ]
- ]
+"mattuck": [
+[
+"0",
+"The many-body problem, for everybody"
+],
+[
+"1",
+"Feynman diagrams, or how to solve the many-body problem by means of pictures"
+],
+[
+"2",
+"Classical quasi particles and the pinball propagator"
+],
+[
+"3",
+"Quantum quasi particles and the quantum pinball propagator"
+],
+[
+"4",
+"Quasi particles in Fermi systems"
+],
+[
+"5",
+"Ground state energy and the vacuum amplitude"
+],
+[
+"6",
+"Bird's-eye view of diagram methods"
+],
+[
+"7",
+"Occupation number formalism (second quantization)"
+],
+[
+"8",
+"More about quasi particles"
+],
+[
+"9",
+"The single-particle propagator re-visited"
+],
+[
+"10",
+"Dyson's equation, renormalization, RPA and ladder approximations"
+],
+[
+"11",
+"Self-consistent renormalization and the existence of the Fermi surface"
+],
+[
+"12",
+"Ground state energy of electron gas and nuclear matter"
+],
+[
+"13",
+"Collective excitations and the two-particle propagator"
+],
+[
+"14",
+"Fermi systems at finite temperature"
+],
+[
+"15",
+"Diagram methods in superconductivity"
+],
+[
+"16",
+"Phonons from a many-body viewpoint"
+],
+[
+"17",
+"Quantum field theory of phase transitions in Fermi systems"
+],
+[
+"18",
+"Feynman diagrams in the Kondo problem"
+],
+[
+"19",
+"The renormalization group"
+]
+],
+"mahan": [
+[
+"1",
+"Introductory material"
+],
+[
+"2",
+"Green's functions at zero temperature"
+],
+[
+"3",
+"Nonzero temperatures"
+],
+[
+"4",
+"Exactly solvable models"
+],
+[
+"5",
+"Homogeneous electron gas"
+],
+[
+"6",
+"Strong correlations"
+],
+[
+"7",
+"Electron–phonon interaction"
+],
+[
+"8",
+"dc conductivities"
+],
+[
+"9",
+"Optical properties of solids"
+],
+[
+"10",
+"Superconductivity"
+],
+[
+"11",
+"Superfluids"
+]
+],
+"agd": [
+[
+"1",
+"General properties of many-particle systems at low temperatures"
+],
+[
+"2",
+"Methods of quantum field theory for T = 0"
+],
+[
+"3",
+"The diagram technique for T ≠ 0"
+],
+[
+"4",
+"Theory of the Fermi liquid"
+],
+[
+"5",
+"Systems of interacting bosons"
+],
+[
+"6",
+"Electromagnetic radiation in an absorbing medium"
+],
+[
+"7",
+"Theory of superconductivity"
+]
+],
+"fetter": [
+[
+"1",
+"Second quantization"
+],
+[
+"2",
+"Statistical mechanics"
+],
+[
+"3",
+"Green's functions and field theory (fermions)"
+],
+[
+"4",
+"Fermi systems"
+],
+[
+"5",
+"Linear response and collective modes"
+],
+[
+"6",
+"Bose systems"
+],
+[
+"7",
+"Field theory at finite temperature"
+],
+[
+"8",
+"Physical systems at finite temperature"
+],
+[
+"9",
+"Real-time Green's functions and linear response"
+],
+[
+"10",
+"Canonical transformations"
+],
+[
+"11",
+"Nuclear matter"
+],
+[
+"12",
+"Phonons and electrons"
+],
+[
+"13",
+"Superconductivity"
+],
+[
+"14",
+"Superfluid helium"
+],
+[
+"15",
+"Applications to finite systems: the atomic nucleus"
+]
+],
+"bruus": [
+[
+"1",
+"First and second quantization"
+],
+[
+"2",
+"The electron gas"
+],
+[
+"3",
+"Phonons; coupling to electrons"
+],
+[
+"4",
+"Mean-field theory"
+],
+[
+"5",
+"Time dependence in quantum theory"
+],
+[
+"6",
+"Linear response theory"
+],
+[
+"7",
+"Transport in mesoscopic systems"
+],
+[
+"8",
+"Green's functions"
+],
+[
+"9",
+"Equation of motion theory"
+],
+[
+"10",
+"Transport in interacting mesoscopic systems"
+],
+[
+"11",
+"Imaginary-time Green's functions"
+],
+[
+"12",
+"Feynman diagrams and external potentials"
+],
+[
+"13",
+"Feynman diagrams and pair interactions"
+],
+[
+"14",
+"The interacting electron gas"
+],
+[
+"15",
+"Fermi liquid theory"
+],
+[
+"16",
+"Impurity scattering and conductivity"
+],
+[
+"17",
+"Green's functions and phonons"
+],
+[
+"18",
+"Superconductivity"
+],
+[
+"19",
+"1D electron gases and Luttinger liquids"
+]
+],
+"coleman": [
+[
+"1",
+"Scales and complexity"
+],
+[
+"2",
+"Quantum fields"
+],
+[
+"3",
+"Conserved particles"
+],
+[
+"4",
+"Simple examples of second quantization"
+],
+[
+"5",
+"Green's functions"
+],
+[
+"6",
+"Landau Fermi-liquid theory"
+],
+[
+"7",
+"Zero-temperature Feynman diagrams"
+],
+[
+"8",
+"Finite-temperature many-body physics"
+],
+[
+"9",
+"Fluctuation–dissipation theorem and linear response theory"
+],
+[
+"10",
+"Electron transport theory"
+],
+[
+"11",
+"Phase transitions and broken symmetry"
+],
+[
+"12",
+"Path integrals"
+],
+[
+"13",
+"Path integrals and itinerant magnetism"
+],
+[
+"14",
+"Superconductivity and BCS theory"
+],
+[
+"15",
+"Retardation and anisotropic pairing"
+],
+[
+"16",
+"Local moments and the Kondo effect"
+],
+[
+"17",
+"Heavy electrons"
+],
+[
+"18",
+"Mixed valence, fluctuations, and topology"
+]
+],
+"altland": [
+[
+"1",
+"From particles to fields"
+],
+[
+"2",
+"Second quantization"
+],
+[
+"3",
+"Path integral"
+],
+[
+"4",
+"Perturbation theory"
+],
+[
+"5",
+"Broken symmetry and collective phenomena"
+],
+[
+"6",
+"Renormalization group"
+],
+[
+"7",
+"Response functions"
+],
+[
+"8",
+"Topological field theory"
+],
+[
+"9",
+"Relativistic field theory"
+],
+[
+"10",
+"Gauge theory"
+],
+[
+"11",
+"Nonequilibrium (classical)"
+],
+[
+"12",
+"Nonequilibrium (quantum)"
+]
+],
+"stefanucci": [
+[
+"1",
+"Second quantization"
+],
+[
+"2",
+"Getting familiar with second quantization: model Hamiltonians"
+],
+[
+"3",
+"Time-dependent problems and equations of motion"
+],
+[
+"4",
+"The contour idea"
+],
+[
+"5",
+"Nonequilibrium Green's functions"
+],
+[
+"6",
+"One-particle Green's function: exact results"
+],
+[
+"7",
+"One-particle Green's function: diagrammatic expansion"
+],
+[
+"8",
+"Hartree–Fock approximation"
+],
+[
+"9",
+"Kadanoff–Baym equations"
+],
+[
+"10",
+"Self-energy and screened interaction: exact results"
+],
+[
+"11",
+"Grand potential: diagrammatic expansion and variational forms"
+],
+[
+"12",
+"Conserving approximations"
+],
+[
+"13",
+"Linear response theory"
+],
+[
+"14",
+"Two-particle Green's function: diagrammatic expansion"
+],
+[
+"15",
+"Electron gas: equilibrium and nonequilibrium correlation effects"
+],
+[
+"16",
+"Green's functions for nonequilibrium fermion–boson systems"
+],
+[
+"17",
+"From Green's functions to simplified many-body approaches"
+]
+],
+"martin": [
+[
+"1",
+"The many-electron problem: introduction"
+],
+[
+"2",
+"Signatures of electron correlation"
+],
+[
+"3",
+"Concepts and models for interacting electrons"
+],
+[
+"4",
+"Mean fields and auxiliary systems"
+],
+[
+"5",
+"Correlation functions"
+],
+[
+"6",
+"Many-body wavefunctions"
+],
+[
+"7",
+"Particles and quasi-particles"
+],
+[
+"8",
+"Functionals in many-particle physics"
+],
+[
+"9",
+"Many-body perturbation theory: expansion in the interaction"
+],
+[
+"10",
+"Many-body perturbation theory via functional derivatives"
+],
+[
+"11",
+"The RPA and the GW approximation for the self-energy"
+],
+[
+"12",
+"GWA calculations in practice"
+],
+[
+"13",
+"GWA calculations: illustrative results"
+],
+[
+"14",
+"RPA and beyond: the Bethe–Salpeter equation"
+],
+[
+"15",
+"Beyond the GW approximation"
+],
+[
+"16",
+"Dynamical mean-field theory"
+],
+[
+"17",
+"Beyond the single-site approximation in DMFT"
+],
+[
+"18",
+"Solvers for embedded systems"
+],
+[
+"19",
+"Characteristic hamiltonians for solids with d and f states"
+],
+[
+"20",
+"Examples of calculations for solids with d and f states"
+],
+[
+"21",
+"Combining Green's functions approaches: an outlook"
+],
+[
+"22",
+"Introduction to stochastic methods"
+],
+[
+"23",
+"Variational Monte Carlo"
+],
+[
+"24",
+"Projector quantum Monte Carlo"
+],
+[
+"25",
+"Path integral Monte Carlo"
+]
+],
+"economou": [
+[
+"1",
+"Time-independent Green's functions"
+],
+[
+"2",
+"Time-dependent Green's functions"
+],
+[
+"3",
+"Physical significance of G: the free-particle case"
+],
+[
+"4",
+"Green's functions and perturbation theory"
+],
+[
+"5",
+"Green's functions for tight-binding Hamiltonians"
+],
+[
+"6",
+"Single impurity scattering"
+],
+[
+"7",
+"Two or more impurities; disordered systems"
+],
+[
+"8",
+"Electrical conductivity and Green's functions"
+],
+[
+"9",
+"Localization, transport, and Green's functions"
+],
+[
+"10",
+"Many-body systems: definitions"
+],
+[
+"11",
+"Properties and use of the Green's functions"
+],
+[
+"12",
+"Calculational methods for g"
+],
+[
+"13",
+"Applications"
+]
+],
+"negele": [
+[
+"1",
+"Second quantization and coherent states"
+],
+[
+"2",
+"General formalism at finite temperature"
+],
+[
+"3",
+"Perturbation theory at zero temperature"
+],
+[
+"4",
+"Order parameters and broken symmetry"
+],
+[
+"5",
+"Green's functions"
+],
+[
+"6",
+"The Landau theory of Fermi liquids"
+],
+[
+"7",
+"Further development of functional integrals"
+],
+[
+"8",
+"Stochastic methods"
+]
+],
+"pines": [
+[
+"1",
+"Volume I: Neutral Fermi liquids"
+],
+[
+"2",
+"Volume I: Response and correlation in neutral systems"
+],
+[
+"3",
+"Volume I: Charged Fermi liquids"
+],
+[
+"4",
+"Volume I: Response and correlation in homogeneous electron systems"
+],
+[
+"5",
+"Volume I: Microscopic theories of the electron liquid"
+],
+[
+"6",
+"Volume II: Experimental and theoretical background on He II"
+],
+[
+"7",
+"Volume II: Elementary excitations"
+],
+[
+"8",
+"Volume II: Elementary excitations in He II"
+],
+[
+"9",
+"Volume II: Superfluid behavior, response to a transverse probe"
+],
+[
+"10",
+"Volume II: Superfluid flow, macroscopic limit"
+],
+[
+"11",
+"Volume II: Basis for the two-fluid model"
+],
+[
+"12",
+"Volume II: First, second, and quasi-particle sound"
+],
+[
+"13",
+"Volume II: Vortex lines"
+],
+[
+"14",
+"Volume II: Microscopic theory, uniform condensate"
+],
+[
+"15",
+"Volume II: Microscopic theory, non-uniform condensate"
+]
+],
+"kadanoff": [
+[
+"1",
+"Mathematical introduction"
+],
+[
+"2",
+"Information contained in G> and G<"
+],
+[
+"3",
+"The Hartree and Hartree–Fock approximations"
+],
+[
+"4",
+"Effect of collisions on G"
+],
+[
+"5",
+"A technique for deriving Green's function approximations"
+],
+[
+"6",
+"Transport phenomena"
+],
+[
+"7",
+"The Hartree approximation, the collisionless Boltzmann equation, and the random phase approximation"
+],
+[
+"8",
+"Relation between real and imaginary time response functions"
+],
+[
+"9",
+"Slowly varying disturbances and the Boltzmann equation"
+],
+[
+"10",
+"Quasi-equilibrium behavior: sound propagation"
+],
+[
+"11",
+"The Landau theory of the normal Fermi liquid"
+],
+[
+"12",
+"The shielded potential"
+],
+[
+"13",
+"The T approximation"
+]
+],
+"wen": [
+[
+"1",
+"Introduction"
+],
+[
+"2",
+"Path integral formulation of quantum mechanics"
+],
+[
+"3",
+"Interacting boson systems"
+],
+[
+"4",
+"Free fermion systems"
+],
+[
+"5",
+"Interacting fermion systems"
+],
+[
+"6",
+"Quantum gauge theories"
+],
+[
+"7",
+"Theory of quantum Hall states"
+],
+[
+"8",
+"Topological and quantum order"
+],
+[
+"9",
+"Mean-field theory of spin liquids and quantum order"
+],
+[
+"10",
+"String condensation, an origin of light and fermions"
+]
+],
+"fradkin": [
+[
+"1",
+"Introduction"
+],
+[
+"2",
+"The Hubbard model"
+],
+[
+"3",
+"The magnetic instability of the Fermi system"
+],
+[
+"4",
+"The renormalization group and scaling"
+],
+[
+"5",
+"One-dimensional quantum antiferromagnets"
+],
+[
+"6",
+"The Luttinger liquid"
+],
+[
+"7",
+"Sigma models and topological terms"
+],
+[
+"8",
+"Spin liquid states"
+],
+[
+"9",
+"Gauge theory, dimer models, and topological phases"
+],
+[
+"10",
+"Chiral spin states and anyons"
+],
+[
+"11",
+"Anyon superconductivity"
+],
+[
+"12",
+"Topology and the quantum Hall effect"
+],
+[
+"13",
+"The fractional quantum Hall effect"
+],
+[
+"14",
+"Topological fluids"
+],
+[
+"15",
+"Physics at the edge"
+],
+[
+"16",
+"Topological insulators"
+],
+[
+"17",
+"Quantum entanglement"
+]
+],
+"auerbach": [
+[
+"1",
+"Electron interactions in solids"
+],
+[
+"2",
+"Spin exchange"
+],
+[
+"3",
+"The Hubbard model and its descendants"
+],
+[
+"4",
+"Ground states of the Hubbard model"
+],
+[
+"5",
+"Ground states of the Heisenberg model"
+],
+[
+"6",
+"Disorder in low dimensions"
+],
+[
+"7",
+"Spin representations"
+],
+[
+"8",
+"Variational wave functions and parent Hamiltonians"
+],
+[
+"9",
+"From ground states to excitations"
+],
+[
+"10",
+"The spin path integral"
+],
+[
+"11",
+"Spin wave theory"
+],
+[
+"12",
+"The continuum approximation"
+],
+[
+"13",
+"Nonlinear sigma model: weak coupling"
+],
+[
+"14",
+"The nonlinear sigma model: large N"
+],
+[
+"15",
+"Quantum antiferromagnets: continuum results"
+],
+[
+"16",
+"SU(N) Heisenberg models"
+],
+[
+"17",
+"The large N expansion"
+],
+[
+"18",
+"Schwinger bosons mean field theory"
+],
+[
+"19",
+"The semiclassical theory of the t–J model"
+]
+]
 }

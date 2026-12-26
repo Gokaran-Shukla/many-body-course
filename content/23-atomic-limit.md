@@ -281,7 +281,7 @@ RISB and "ghost" Gutzwiller methods add auxiliary orbitals and recover Hubbard b
 
 **Read next.** Module 24: where quasiparticles disappear altogether.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Starting from atoms or constrained particles gives split or heavy bands without perturbation theory in U.
@@ -292,6 +292,8 @@ economou 13:23.1 | compares approximations for the Hubbard model.
 stefanucci 2:23.1,23.2 | solves small Hubbard systems exactly and explains Brinkman–Rice.
 martin 3:23.1; 6:23.2; 8:23.2; 19:23.4 | links Gutzwiller functions, functionals and real d and f systems.
 altland 2:23.5 | derives the t–J model.
+auerbach 3:23.5 | derives the t–J model; its last chapter treats a hole in a magnet.
+fradkin 2:23.1 | discusses the strong-coupling limit.
 differ: Uc in units of |ε̄| with or without spin; J/N or J in large-N models.
 :::
 

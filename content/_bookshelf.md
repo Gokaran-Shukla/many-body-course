@@ -2,7 +2,7 @@
 
 **How to use them.** Read the module here first, because you can try everything as you go. Then open the matching chapter for another point of view. Every module ends with a short list that says where to look and why.
 
-**The ten core books** are mapped chapter by chapter on their own page: [Ten books, one course](ten-books.html).
+**The sixteen core books** are mapped chapter by chapter on their own page: [Sixteen books, one course](ten-books.html).
 
 **If you read only one**, take Mattuck as a beginner, Bruus and Flensberg or Coleman as a second book, and Martin, Reining and Ceperley if you calculate real materials.
 

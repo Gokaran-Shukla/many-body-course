@@ -330,7 +330,7 @@ Laser-based ARPES reaches 1 meV resolution and beams smaller than a micrometre. 
 
 **Read next.** Module 4: imaginary time, where calculations become easy.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Adding and removing a particle defines G, and its spectral function is positive, normalised and measurable.
@@ -343,6 +343,8 @@ coleman 5:3.1,3.2,3.3 | connects the function with experiments.
 economou 10:3.1; 11:3.2,3.4 | builds on the one-particle case.
 stefanucci 6:3.2,3.3,3.4 | collects exact results, with a careful account of photoemission.
 martin 5:3.1,3.2; 7:3.3 | defines correlation functions generally and discusses what a quasiparticle is.
+negele 5:3.1,3.2 | connects Green's functions with observables.
+kadanoff 1:3.1; 2:3.3,3.4 | reads all thermodynamics from G> and G<.
 differ: Factors of 2π and signs in A. Here ∫A dω = 1. Others use A = −2 Im G with ∫A dω/2π = 1.
 :::
 

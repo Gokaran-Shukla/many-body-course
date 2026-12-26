@@ -254,3 +254,25 @@ wide-band limit :: A lead with constant density of states, which gives a constan
 zero-bias anomaly :: A dip of the tunnelling conductance at zero voltage caused by interaction.
 zero-phonon line :: The peak in a spectrum in which no vibration is excited.
 zero sound :: An oscillation of the shape of the Fermi surface that travels without collisions.
+superexchange :: Virtual hops between neighbours that make opposite spins favourable.
+Heisenberg model :: Spins on a lattice coupled to their neighbours.
+Mermin–Wagner theorem :: At any temperature above zero, magnets with a free choice of direction don't order in one or two dimensions.
+spin coherent state, spin coherent states :: A spin state that points as sharply as possible in one direction.
+nonlinear sigma model :: The field theory of an order parameter of fixed length that can only turn.
+Haldane gap :: The energy gap of spin chains with whole-number spin.
+Schwinger boson, Schwinger bosons :: Two kinds of bosons that together represent a spin.
+spinon, spinons :: A particle that carries spin but no charge.
+spin liquid, spin liquids :: A magnet that stays disordered at zero temperature and has fractional excitations.
+valence bond, valence bonds :: Two spins paired into a singlet.
+topological order :: An order in long-range entanglement, invisible to local measurements.
+quantum Hall effect :: The Hall resistance of a 2D electron gas takes exact fractions of h/e².
+Laughlin state, Laughlin states :: The wave function of the fractional quantum Hall liquid at one third filling and its relatives.
+composite fermion, composite fermions :: An electron bound to an even number of flux quanta.
+fractional charge :: A particle-like excitation with a fraction of an electron's charge.
+anyon, anyons :: A particle in two dimensions that is neither boson nor fermion.
+Chern–Simons theory :: A field theory that ties magnetic flux to charge.
+chiral Luttinger liquid :: The electrons at the edge of a quantum Hall liquid. They run in one direction only.
+toric code :: A solvable model of spins whose ground states are loops. It stores information without local traces.
+string condensation :: A state in which strings of any length appear freely. Its ends behave like particles.
+topological insulator, topological insulators :: A material that insulates inside and conducts at its surface, protected by a symmetry.
+entanglement entropy :: A measure of how strongly a region is entangled with the rest.

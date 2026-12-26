@@ -314,7 +314,7 @@ Neutron data combined with photoemission allow a direct test whether spin fluctu
 
 **Read next.** Module 15: what all these approximations have in common.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Repeated interactions in the spin channel give an enhanced, slow response that scatters electrons strongly.
@@ -325,6 +325,7 @@ altland 5:14.2; 6:14.3 | brings in the critical theory of Hertz and Millis.
 stefanucci 14:14.1 | has the ladders on the contour, with conserving properties.
 martin 15:14.1,14.4; 17:14.3 | compares FLEX and T-matrix with cluster methods.
 agd 4:14.2 | shows how spin waves of the Fermi liquid come from the vertex.
+fradkin 3:14.2 | follows Stoner's criterion with fluctuations.
 differ: χ per spin or total: the instability is Uχ0 = 1 with χ0 per spin, or U χ0/2 = 1 in TPSC papers.
 :::
 

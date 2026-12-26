@@ -517,9 +517,66 @@ $$\Sigma_{11}=2gn_0,\ \Sigma_{12}=gn_0,\quad\mu=\Sigma_{11}(0)-\Sigma_{12}(0)$$
 | **Learn it** | [[30.2]] · [[30.5]] |
 
 
+## Constraints and emergent fields
+
+### Spins as Schwinger bosons
+
+:::feyn
+g 0 1 1.4 1
+o 1.9 1 0.5 λ, Q
+g 2.4 1 3.8 1
+:::
+
+$$\Sigma=\begin{pmatrix}\lambda&-Q\gamma_{\mathbf k}\\-Q\gamma_{\mathbf k}&\lambda\end{pmatrix},\qquad\omega=\sqrt{\lambda^2-Q^2\gamma_{\mathbf k}^2}$$
+
+| | |
+|---|---|
+| **−Im Σ** | none at large $N$; $\frac1N$ corrections give lifetimes |
+| **Trust it when** | short-range order, magnets in 2D at $T>0$ |
+| **Code** | `w = np.sqrt(lam**2 - (Q*gamma)**2)` |
+| **Learn it** | [[35.5]] · [[35.3]] |
+
+### Fermions and a gauge field
+
+:::feyn
+g 0 1 1 1
+. 1 1
+G 1 1 3.4 1
+. 3.4 1
+g 3.4 1 4.4 1
+w 1 1 3.4 1 0.7
+:::
+
+$$\Sigma(\omega)\sim\omega^{2/3}\ \text{(short range)},\qquad\omega\ln\omega\ \text{(Coulomb)}$$
+
+| | |
+|---|---|
+| **−Im Σ** | larger than ω: no quasiparticle |
+| **Trust it when** | half-filled Landau level, spinon Fermi surface; gauge-invariant quantities are safer |
+| **Code** | `S = -1j * C * abs(w)**(2/3)` |
+| **Learn it** | [[36.2]] · [[35.6]] |
+
+### Topology from the static self-energy
+
+:::feyn
+g 0 1 1.4 1
+o 1.9 1 0.5 Σ(0)
+g 2.4 1 3.8 1
+:::
+
+$$H_{\text{top}}(\mathbf k)=H_0(\mathbf k)+\Sigma(0,\mathbf k)$$
+
+| | |
+|---|---|
+| **−Im Σ** | zero at $\omega=0$ in an insulator |
+| **Trust it when** | gapped, $\Sigma(0)$ finite, no topological order |
+| **Code** | `C = chern(H0 + S0)` |
+| **Learn it** | [[36.1]] |
+
+
 ## Not sure which one?
 
 :::widget chooser
 :::
 
-The last module compares nine of them on the same system: [[34.2]].
+Module 34 compares nine of them on the same system: [[34.2]].

@@ -318,7 +318,7 @@ Plasmons in graphene and in two-dimensional superlattices are tuned by gates and
 
 **Read next.** Module 12: the self-energy made with $W$.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Chains of bubbles turn the bare force into W = V/(1 − Vχ0), with screening at low and plasmons at high frequency.
@@ -331,6 +331,8 @@ coleman 7:11.2,11.5; 9:11.4 | includes the large-N argument for RPA.
 altland 4:11.5; 5:11.1,11.4 | derives RPA from a Hubbard–Stratonovich field.
 stefanucci 13:11.4; 15:11.2,11.4,11.5 | adds the real-time build-up of screening.
 martin 11:11.1; 14:11.1,11.6 | connects with optical spectra and constrained RPA.
+pines 3:11.3; 4:11.2,11.4; 5:11.1,11.5 | explains screening and plasmons with sum rules. The clearest physical account.
+kadanoff 7:11.1 | derives RPA as time-dependent Hartree theory.
 differ: χ0 (density response) and polarisation P or Π differ in sign and in units of V.
 :::
 

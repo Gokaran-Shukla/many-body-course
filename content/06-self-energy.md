@@ -327,7 +327,7 @@ Extracting self-energies from experiment is an active field: machine-learned inv
 
 **Read next.** Part II begins with the only case that is exact: leads and baths.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Chains of irreducible parts sum to Dyson's equation, and Σ(k, ω) holds shift, weight and lifetime.

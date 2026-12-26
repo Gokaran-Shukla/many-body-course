@@ -319,7 +319,7 @@ Real-time and steady-state diagrammatic methods ("inchworm", tensor cross interp
 
 **Read next.** Module 34: put all methods side by side.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Stochastic sampling gives numbers with error bars where no approximation is under control.
@@ -329,6 +329,7 @@ mahan 5:33.2 | uses Monte Carlo energies for the electron gas.
 coleman 12:33.3 | shows where fermion signs come from in path integrals.
 altland 3:33.3 | does the same with emphasis on the action.
 mattuck 6:33.5 | asks which diagrams to sum: compare with summing all.
+negele 8:33.1,33.2 | is a thorough early treatment of quantum Monte Carlo.
 differ: "Exact" may mean exact up to statistics, or up to fixed nodes. Read the small print.
 :::
 

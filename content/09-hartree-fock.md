@@ -301,7 +301,7 @@ Hybrid functionals mix a part of Fock exchange into density-functional theory. M
 
 **Read next.** Module 10: the first dynamic self-energy.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: First order gives a static field, direct and exchange, usually solved self-consistently.
@@ -315,6 +315,10 @@ altland 5:9.3; 6:9.4 | sees mean fields as saddle points.
 stefanucci 8:9.1,9.2,9.5 | has a complete chapter, including two-electron ground states.
 martin 4:9.4,9.5; 6:9.4 | compares Hartree–Fock with density-functional theory and with wave functions.
 economou 13:9.3 | shows a Hubbard example.
+negele 4:9.4 | treats broken symmetry in general.
+kadanoff 3:9.1 | derives both diagrams from the equation of motion.
+fradkin 3:9.4 | finds magnetic states with fields.
+wen 5:9.4 | adds density waves of interacting fermions.
 differ: Sizes of energies: Ry (Mahan, Fetter) or Hartree (Stefanucci, Martin), a factor of two.
 :::
 

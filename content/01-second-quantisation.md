@@ -308,7 +308,7 @@ Exact answers on small clusters, density-matrix renormalisation on long chains a
 
 **Read next.** Module 2: Green's functions for one particle.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Occupation numbers replace labelled particles, and one- and two-body operators get a universal form.
@@ -321,6 +321,9 @@ coleman 1:1.1; 2:1.2; 3:1.2,1.3; 4:1.4 | adds the idea of fields and of scale, w
 altland 1:1.2; 2:1.2,1.3,1.4 | comes from classical fields and reaches the Hubbard model fast.
 stefanucci 1:1.2,1.3; 2:1.4,1.5 | is strong on model Hamiltonians, with exact solutions of small ones.
 martin 1:1.1; 2:1.5; 3:1.4,1.5; 6:1.5 | asks what correlation is and where one sees it. The dimer runs through the whole book.
+negele 1:1.2,1.3 | introduces Fock space and coherent states together.
+fradkin 2:1.4 | studies the symmetries of the Hubbard model.
+auerbach 1:1.4; 3:1.4 | derives the lattice models from Coulomb's law.
 differ: Order of labels in V and factors of ½. Compare the formula for the Hartree energy before you mix results.
 :::
 

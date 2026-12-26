@@ -340,7 +340,7 @@ Recursive Green's functions with millions of orbitals describe real nanowires an
 
 **Read next.** Module 3: the same function for interacting particles.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: G is the resolvent. Its poles are energies, and obstacles are included by a Dyson equation.
@@ -350,6 +350,7 @@ bruus 8:2.1,2.4; 12:2.3 | is short and leads directly to many particles.
 mahan 4:2.4 | treats potential scattering as an exactly solvable model.
 stefanucci 2:2.5 | uses the embedding idea from the start.
 martin 7:2.5 | shows how eliminating degrees of freedom creates a self-energy.
+wen 4:2.2 | uses free fermions to discuss response and topology.
 differ: Sign and prefactor. Some define G as 1/(H − z). Economou uses 1/(z − H), as here.
 :::
 

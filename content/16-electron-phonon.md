@@ -308,7 +308,7 @@ Electron–phonon self-energies from first principles (EPW, ABINIT, Perturbo) wi
 
 **Read next.** Module 17: when the coupling is strong or the band is empty.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Emission and absorption of phonons give a self-energy with a kink at the phonon energy and mass 1 + λ.

@@ -298,7 +298,7 @@ June 2026 brought a construction of vertex corrections (G3W2 class) with guarant
 
 **Read next.** Part III: electrons and other particles. Module 16 starts with phonons.
 
-## Ten books, one chapter
+## Sixteen books, one chapter
 
 :::merge
 all: Vertex functions complete the theory, and approximations that come from a functional keep conservation laws.
@@ -311,6 +311,7 @@ bruus 16:15.3 | derives the conserving ladder for impurities.
 coleman 10:15.3; 8:15.2 | uses the Luttinger–Ward functional for thermodynamics.
 fetter 5:15.1 | writes the exact equations for polarisation.
 altland 4:15.1 | links the vertex with generating functions.
+kadanoff 5:15.1,15.2 | introduces generating functionals and conserving approximations.
 differ: Γ denotes the three-point vertex (Hedin) or the four-point one (Abrikosov, Rohringer). Φ and Y, Ψ functionals differ by the choice of variables G or (G, W).
 :::
 
